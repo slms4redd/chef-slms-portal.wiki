@@ -117,14 +117,13 @@ The definitions found into **dna.json** are overridden to those found into **def
 
 ### Suggested workaround for knows errors
 
-The issues #27 #29 #30 #31 contains some reports about some problems that has been occurred during attemps of chef deployment processes. Check the issue list if you experienced a strange process error and follow the workaround suggested.
+The issues https://github.com/nfms4redd/chef-nfms-portal/issues/27 https://github.com/nfms4redd/chef-nfms-portal/issues/29 https://github.com/nfms4redd/chef-nfms-portal/issues/30 https://github.com/nfms4redd/chef-nfms-portal/issues/31 contains some reports about some problems that has been occurred during attemps of chef deployment processes. Check the issue list if you experienced a strange process error and follow the workaround suggested.
 
 Usually the workaround consist in 
 
 * Manual installation of the stuff needed (usually chef notify which command fails)
 * Cache cleaning ( **Very Important** )
 * Restart the chef process and cross your fingers
-
 
 
 
