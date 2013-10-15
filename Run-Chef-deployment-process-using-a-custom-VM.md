@@ -1,5 +1,5 @@
 This guide contains all the instructions to install the complete NFMS system using a Chef deployment script without using Vagrant.
-
+[q](q)
 So the Chef script user is responsible for create a Linux VM than execute the Chef script on that VM. No Vagrant steps are used to download a box. So any Linux Distribution and any virtualization tool can be used.
 
 **NOTE** that the NFMS system has been tested only on CentOS and Ubuntu distributions.
