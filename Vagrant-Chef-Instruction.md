@@ -1,6 +1,3 @@
-# Chef NFMS portal cookbook
-
-
 ## Description
 
 Installs and configures a complete UNREDD NFMS portal
