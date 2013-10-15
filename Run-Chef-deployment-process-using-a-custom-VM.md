@@ -74,7 +74,58 @@ Execute the following command from the directory /var/chef-solo::
 $ sudo chef-solo -c solo.rb -j dna.json
 ```
 
-### Notes about solo.rb and dna.json files
+### Configure the deployment using solo.rb and dna.json
 
-bla bla
+The most important lines in the **solo.rb** file are::
+
+```
+file_cache_path "/var/vagrant-cache"
+cookbook_path ["/var/chef-solo/cookbooks"]
+```
+
+The cache location is automatically created if it doesn't exist.
+Configure cookbook_path if you want move the cookbook dir in another part of the FileSystem
+
+The **dna.json** contains the information to configure the deployment: postgres users to create, urls where download resources and so on::
+
+```
+{
+  "omnibus_updater": {
+    "version": "10.18.2"
+  },
+  "postgresql": {
+    "version": "9.1",
+    "password": {
+      "postgres": "postgres"
+    },
+    "pg_hba": [
+      {
+        "type": "local",
+        "db": "all",
+        "user": "postgres",
+        "addr": null,
+        "method": "ident"
+      },
+    [...]
+```
+
+The json structure is create with the same structure of the file default.rb https://github.com/nfms4redd/chef-nfms-portal/blob/master/cookbooks/unredd-nfms-portal/attributes/default.rb .
+
+This file contains all the resources definitions that are used inside the ruby receipts used in the chef deployment process.
+
+The definitions found into **dna.json** are overridden to those found into **default.rb** . So remember: The **dna.json** win against **default.rb** .
+
+### Suggested workaround for knows errors
+
+The issues #27 #29 #30 #31 contains some reports about some problems that has been occurred during attemps of chef deployment processes. Check the issue list if you experienced a strange process error and follow the workaround suggested.
+
+Usually the workaround consist in 
+
+* Manual installation of the stuff needed (usually chef notify which command fails)
+* Cache cleaning ( **Very Important** )
+* Restart the chef process and cross your fingers
+
+
+
+
 
