@@ -1,7 +1,4 @@
-## Description
-
-Installs and configures a complete UNREDD NFMS portal
-
+Tasklist about how to install and configures a complete UNREDD NFMS portal using a **vagrant box** and the **chef deployment process**
 
 ## Requirements
 
