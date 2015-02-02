@@ -10,6 +10,7 @@ Install an **ssh server** and **vim** that is used as the editor in the followin
 
 * **sudo apt-get install openssh-server**
 * **sudo apt-get install vim**
+* **sudo update-locale LC_ALL="en_US.UTF-8"**
 
 ### Install Chef-Solo 10.18.2
 
@@ -76,6 +77,21 @@ Execute the following command from the directory /var/chef-solo::
 $ sudo chef-solo -c solo.rb -j dna.json
 ```
 
+**If the following error occurs**
+```
+================================================================================
+Error executing action `install` on resource 'chef_gem[pg]'
+================================================================================
+
+Gem::InstallError
+-----------------
+pg requires Ruby version >= 1.9.3.
+```
+**Execute the following line and execute again the chef install command.**
+```
+sudo gem install pg -v 0.17.1
+```
+
 ### Configure the deployment using solo.rb and dna.json
 
 The most important lines in the **solo.rb** file are::
@@ -126,7 +142,5 @@ Usually the workaround consist in
 * Manual installation of the stuff needed (usually chef notify which command fails)
 * Cache cleaning ( **Very Important** )
 * Restart the chef process and cross your fingers
-
-
 
 
