@@ -91,6 +91,7 @@ pg requires Ruby version >= 1.9.3.
 ```
 sudo gem install pg -v 0.17.1
 ```
+if you see an error related to some doc generation... don't care about it and go ahead :)
 
 ### Configure the deployment using solo.rb and dna.json
 
