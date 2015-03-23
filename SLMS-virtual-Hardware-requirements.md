@@ -36,7 +36,7 @@ Therefore, **2/2.5 GB** RAM seems to be a good value for a *training virtual mac
 * **diss_geoserver** heap 2048 MB perm 256 MB
 * **postgres** shared buffers** increase the shared buffers as suggested in the [Postgres documentation](http://www.postgresql.org/docs/9.1/static/runtime-config-resource.html#GUC-SHARED-BUFFERS)
 
-*Please note that for production systems we are referring to **static memory values** and not to the maximum heap and permgen values as for the training environments*; The value above can be tuned after some testing.
+*Please note that for production systems we are referring to static memory values and not to the maximum heap and permgen values as for the training environments*; The value above can be tuned after some testing.
 
 In the case of production systems, **6 GB seems to be a good average value** to suggest for a *production system*. 4 GB can also be ok if the staging system is not used and the related Tomcat instances are turned off.
 
