@@ -5,6 +5,8 @@ Defining generic hardware requirements for SLMS is not possible since portals ca
 
 So below there are some guidelines in order to properly dimension CPU, Memory, hard disk and some notes about the hypervisor.
 
+> keep in mind that 99% of the times bad performances depends on bad data optimization
+
 ## CPU
 * **2 Virtual cores** for *training environments* on a workshop virtual machine.
 * **4 Virtual cores** for *production systems* (assuming to have all the machine dedicated to the SLMS).
@@ -43,8 +45,8 @@ Since the *trainings* usually use resampled data **20 GB of disk space** is enou
 
 ## Hypervisor
 The team in Rome work with VMware products, using:
-* A type2 hypervisor called  VMware player (versions 5/6) to run workshops and create reference/development environment
-* A type1 hypervisor called VMware ESXi (version 5.x) to run production virtual machines and common test environments.
+* A type2 hypervisor called  **VMware player (versions 5/6)** to run workshops and create reference/development environment
+* A type1 hypervisor called **VMware ESXi (version 5.x)** to run production virtual machines and common test environments.
 
 Although is not a strict requirement when it is possible is always preferable to work with these hypervisors.
 
