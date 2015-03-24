@@ -4,4 +4,4 @@
 
 ***
 
-[Platform hardware and OS requirements](https://github.com/slms4redd/chef-slms-portal/wiki/SLMS-virtual-Hardware-requirements)
+* [Platform hardware and OS requirements](https://github.com/slms4redd/chef-slms-portal/wiki/SLMS-virtual-Hardware-requirements)
