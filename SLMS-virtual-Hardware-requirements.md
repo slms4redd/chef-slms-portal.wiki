@@ -63,9 +63,9 @@ Any other Debian-based distributions **should** work with the slms-chef-cookbook
 
 ``CentOS 7.x`` series need for new tomcat scripts since it use *systemd* instead of the *systemV init* for processes management.
 
-In case of manual deployment (NOT RECOMENDED) any recent Linux distribution could be suitable to host the application.
+In case of manual deployment (NOT RECOMENDED) any recent Linux distribution could be suitable to host the SLMS applications.
 
-Windows platform are not supported at all.
+``Windows`` platforms are not supported at all.
 
 
 
