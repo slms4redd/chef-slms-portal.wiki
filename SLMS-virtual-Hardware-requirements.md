@@ -55,13 +55,13 @@ Although is not a strict requirement when it is possible is always preferable to
 ## Operating System
 The suggested operating system to use is **Ubuntu 12.04 (Precise Pangolin) 64bit LTS - server distribution** for production systems and its desktop version for training environments.
 
-We are planning to support **Ubuntu 14.04 LTS (Trusty Tahr) 64bit LTS** but the chef-cookbook require for major changes in order to run properly on thet OS.
+We are planning to support **Ubuntu 14.04 LTS (Trusty Tahr) 64bit LTS** but the chef-cookbook require major changes in order to run properly on thet OS.
 
 Any other Debian-based distributions **should** work with the slms-chef-cookbook although they haven't been tested yet.
 
-CentOS 5.x and the related Redhat version **should** work with a little change in the tomcat start/stop scripts ( see [here](https://github.com/geosolutions-it/scripts/tree/master/tomcat-mngmt) )
+CentOS 6.x and the related Redhat version **should** work with a little change in the tomcat start/stop scripts ( see [here](https://github.com/geosolutions-it/scripts/tree/master/tomcat-mngmt) )
 
-6.x series need for new tomcat scripts since it use **systemd** instead of the **systemV** for managing processes.
+CentOS 7.x series need for new tomcat scripts since it use *systemd* instead of the *systemV init* for processes management.
 
 
 
