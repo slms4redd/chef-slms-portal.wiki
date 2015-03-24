@@ -51,3 +51,20 @@ The team in Rome work with VMware products, using:
 * A type1 hypervisor called **VMware ESXi (version 5.x)** to run production virtual machines and common test environments.
 
 Although is not a strict requirement when it is possible is always preferable to work with these hypervisors.
+
+## Operating System
+The suggested operating system to use is **Ubuntu 12.04 (Precise Pangolin) 64bit LTS - server distribution** for production systems and its desktop version for training environments.
+
+We are planning to support **Ubuntu 14.04 LTS (Trusty Tahr) 64bit LTS** but the chef-cookbook require for major changes in order to run properly on thet OS.
+
+Any other Debian-based distributions **should** work with the slms-chef-cookbook although they haven't been tested yet.
+
+CentOS 5.x and the related Redhat version **should** work with a little change in the tomcat start/stop scripts ( see [here](https://github.com/geosolutions-it/scripts/tree/master/tomcat-mngmt) )
+
+6.x series need for new tomcat scripts since it use **systemd** instead of the **systemV** for managing processes.
+
+
+
+
+
+
