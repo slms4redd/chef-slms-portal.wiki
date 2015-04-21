@@ -6,6 +6,8 @@ The Chef script user is responsible for create a Linux VM and then execute the C
 
 A said before, the first step to do is to create the Virtual Machine using your favorite Linux Distribution. The suggested one, since it is the most used by the users of this project, is **Ubuntu 12.04 LTS server 64bit** that is taken as reference for the following instructions. 
 
+> The suggested minor release is the **12.04.5** but it needs for a fix after a fresh installation. [Follow these rules]([Ubuntu 12.04.5 Required fix](https://github.com/slms4redd/chef-slms-portal/wiki/Ubuntu-12.04.5-required-fix)) to fix it.
+
 Install an **ssh server** and **vim** that is used as the editor in the following examples.
 
 * **sudo apt-get install openssh-server**
