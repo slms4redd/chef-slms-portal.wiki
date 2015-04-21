@@ -5,3 +5,5 @@
 ***
 
 * [Platform hardware and OS requirements](https://github.com/slms4redd/chef-slms-portal/wiki/SLMS-virtual-Hardware-requirements)
+
+* [Ubuntu 12.04.5 Required fix](https://github.com/slms4redd/chef-slms-portal/wiki/Ubuntu-12.04.5-required-fix)
