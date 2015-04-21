@@ -16,12 +16,14 @@ if you get some errors like the following:
 
 you must run these commands:
 
-`sudo apt-get clean`
-`sudo rm -rf /var/lib/apt/lists/*`
-`sudo rm -rf /var/lib/apt/lists/partial/*`
-`sudo apt-get clean`
-`sudo apt-get update`
-`sudo apt-get upgrade`
+```
+sudo apt-get clean
+sudo rm -rf /var/lib/apt/lists/*
+sudo rm -rf /var/lib/apt/lists/partial/*
+sudo apt-get clean
+sudo apt-get update
+sudo apt-get upgrade
+```
 
 and the errors will be fixed. 
 
