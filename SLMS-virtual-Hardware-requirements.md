@@ -55,6 +55,8 @@ Although is not a strict requirement when it is possible is always preferable to
 ## Operating System
 The suggested operating system to use is **Ubuntu 12.04 (Precise Pangolin) 64bit LTS - server distribution** for production systems and its desktop version for training environments.
 
+> The suggested minor release is the **12.04.5** but it needs for a fix after a fresh installation. [Follow these rules](https://github.com/slms4redd/chef-slms-portal/wiki/Ubuntu-12.04.5-required-fix) to fix it.
+
 We are planning to support ``Ubuntu 14.04 LTS (Trusty Tahr) 64bit LTS`` but the chef-cookbook requires major changes in order to run properly on thet OS.
 
 Any other Debian-based distributions **should** work with the slms-chef-cookbook although they haven't been tested yet.
