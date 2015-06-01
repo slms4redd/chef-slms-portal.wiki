@@ -29,6 +29,7 @@ $ sudo apt-get install opscode-keyring
 # During the next step you will be asked for a parameter that is not used, you can leave it blank.
 $ sudo apt-get install chef
 $ chef-solo -version
+# You should get Chef: 10.18.2
 ```
 
 **WARNING** in case of error message regarding LC_ALL ecc. see here: http://codetheory.in/fixing-locale-warnings-notices-issues-on-linux-server-or-desktop/
@@ -145,5 +146,4 @@ Usually the workaround consist in
 * Manual installation of the stuff needed (usually chef notify which command fails)
 * Cache cleaning ( **Very Important** )
 * Restart the chef process and cross your fingers
-
 
