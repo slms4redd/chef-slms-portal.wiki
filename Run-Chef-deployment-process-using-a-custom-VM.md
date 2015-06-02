@@ -16,20 +16,20 @@ Install an **ssh server** and **vim** that is used as the editor in the followin
 
 ### Install Chef-Solo 10.18.2
 
-Run the following commands. The lines beginning with # are comments that describe actions to do, the ones that begin with $ should be copied on the Linux command line. The $ symbolizes the command line so you do not have to include it::
+Run the following commands on bash::
 
 ```
-$ sudo vim /etc/apt/sources.list
+sudo vim /etc/apt/sources.list
 # Add  "deb http://apt.opscode.com/ precise-0.10 main"
 # (Without the quotes) at the end of the cild /etc/apt/sources.list
-$ gpg --keyserver keys.gnupg.net --recv-keys 83EF826A
-$ gpg --export packages@opscode.com | sudo tee /etc/apt/trusted.gpg.d/opscode-keyring.gpg > /dev/null
-$ sudo apt-get update
-$ sudo apt-get install opscode-keyring
+gpg --keyserver keys.gnupg.net --recv-keys 83EF826A
+gpg --export packages@opscode.com | sudo tee /etc/apt/trusted.gpg.d/opscode-keyring.gpg > /dev/null
+sudo apt-get update
+sudo apt-get install opscode-keyring
 # During the next step you will be asked for a parameter that is not used, you can leave it blank.
-$ sudo apt-get install chef
-$ chef-solo -version
-# You should get Chef: 10.18.2
+sudo apt-get install chef
+chef-solo -version
+You should get Chef: 10.18.2
 ```
 
 **WARNING** in case of error message regarding LC_ALL ecc. see here: http://codetheory.in/fixing-locale-warnings-notices-issues-on-linux-server-or-desktop/
