@@ -46,7 +46,7 @@ Copy the **cookbooks** and the files **solo.rb** and **dna.json** in the directo
 
 * **cookbooks** are stored in the root of the git this repo. Copy exactly all the directory with its content without modify the structure.
 
-* **dna.json** is the file that contains Urls, usernames Passwords ecc... that can be customized. This file must be copied in /var/chef-solo directory and can be found into the *customVMfiles* directory in the root of the chef-nfms-portal repo. The file **dna-production.json** install Tomcat7 instead of Tomcat6, and sets values for Java xms and xmx that are more suitable for a production environment.
+* **dna.json** is the file that contains Urls, usernames Passwords ecc... that can be customized. This file must be copied in /var/chef-solo directory and can be found into the *customVMfiles* directory in the root of the chef-nfms-portal repo. The file **dna-production.json** sets values for Java xms and xmx that are more suitable for a production environment.
 
 * **solo.rb** contains some path specification used during the process.
 
