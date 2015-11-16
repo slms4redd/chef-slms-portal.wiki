@@ -1,6 +1,8 @@
 ###SLMS lite-installer
 
 ####PROBLEMS
+* A renaming is required: remove prefix **diss_** from *diss_geostore* (webapp and db)
+* remove stg_geostore script
 
 ####Check passed
 * stg_geostore IS NOT deployed
