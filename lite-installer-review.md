@@ -5,6 +5,7 @@
 * remove stg_geostore script
 * remove old input dir flow folders (old = folders belong to deleted flows)
 * the ingestStaticRasterData flow still try to publish in the ext dir of stg_geoserver, but it has been deleted...
+* use the tomcat 7.0.65 instead of 7.0.62
 
 ####Check passed
 * stg_geostore IS NOT deployed
