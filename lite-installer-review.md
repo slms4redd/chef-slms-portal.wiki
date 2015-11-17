@@ -3,6 +3,8 @@
 ####PROBLEMS
 * A renaming is required: remove prefix **diss_** from *diss_geostore* (webapp and db)
 * remove stg_geostore script
+* remove old input dir flow folders (old = folders belong to deleted flows)
+* the ingestStaticRasterData flow still try to publish in the ext dir of stg_geoserver, but it has been deleted...
 
 ####Check passed
 * stg_geostore IS NOT deployed
