@@ -137,6 +137,22 @@ This file contains all the resources definitions that are used inside the ruby r
 
 The definitions found into **dna.json** are overridden to those found into **default.rb** . So remember: The **dna.json** win against **default.rb** .
 
+### Alternative procedure in case the Opscode apt repository is not working
+(To be reviewed)
+
+```
+sudo apt-get install rubygems
+sudo gem install pg -v 0.17.1
+sudo apt-add-repository 'http://apt.poise.io chef-10'
+sudo apt-key adv --keyserver hkp://pgp.mit.edu --recv 594F6D7656399B5C
+sudo apt-get update
+sudo apt-get install chef
+```
+
+(see https://coderanger.net/chef-apt/)
+
+Then proceed as above from the creation of the /var/chef-solo directory
+
 ### Suggested workaround for knows errors
 
 The issues https://github.com/nfms4redd/chef-nfms-portal/issues/27 https://github.com/nfms4redd/chef-nfms-portal/issues/29 https://github.com/nfms4redd/chef-nfms-portal/issues/30 https://github.com/nfms4redd/chef-nfms-portal/issues/31 contains some reports about some problems that has been occurred during attemps of chef deployment processes. Check the issue list if you experienced a strange process error and follow the workaround suggested.
