@@ -149,6 +149,7 @@ sudo apt-add-repository 'http://apt.poise.io chef-10'
 sudo apt-key adv --keyserver hkp://pgp.mit.edu --recv 594F6D7656399B5C
 sudo apt-get update
 sudo apt-get install chef
+sudo mkdir /var/vagrant-cache
 ```
 
 (see https://coderanger.net/chef-apt/)
