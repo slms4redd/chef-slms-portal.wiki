@@ -144,6 +144,7 @@ The definitions found into **dna.json** are overridden to those found into **def
 sudo apt-get install rubygems
 sudo apt-get install libpq-dev
 sudo gem install pg -v 0.17.1
+sudo apt-get install python-software-properties
 sudo apt-add-repository 'http://apt.poise.io chef-10'
 sudo apt-key adv --keyserver hkp://pgp.mit.edu --recv 594F6D7656399B5C
 sudo apt-get update
